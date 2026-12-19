@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Ananya S</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="nav container">
+
+        <a class="brand" href="index.html">Ananya<span>.</span></a>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main class="container page-section">
+
+    <div class="page-title">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h1>Contact Me</h1>
+        <p>Feel free to contact me using the details below.</p>
+    </div>
+
+    <section class="content-card contact-card">
+
+        <div>
+            <h2>Contact Information</h2>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:ananyass488@gmail.com">
+                    ananyass488@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                <a href="tel:8904855621">8904855621</a>
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Shivamogga, Karnataka, India
+            </p>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="contact-form" class="contact-form">
+
+            <input type="hidden" name="_subject"
+                   value="New Message from Ananya Website">
+
+            <input type="hidden" name="_template"
+                   value="table">
+
+            <input type="hidden" name="_captcha"
+                   value="false">
+
+            <label for="visitor-name">Your Name</label>
+
+            <input type="text"
+                   id="visitor-name"
+                   name="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <label for="visitor-email">Your Email</label>
+
+            <input type="email"
+                   id="visitor-email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label for="visitor-message">Message</label>
+
+            <textarea id="visitor-message"
+                      name="message"
+                      rows="4"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <button class="btn" id="send-btn" type="submit">
+                Send Message
+            </button>
+
+            <p id="form-message"
+               class="form-message"
+               aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>
+        © <span id="year"></span> Ananya S.
+        All rights reserved.
+    </p>
+</footer>
+
+</body>
+</html>
