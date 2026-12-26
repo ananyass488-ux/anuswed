@@ -1,14 +1,174 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--navy:#102a56;--blue:#2563eb;--light:#eff6ff;--ink:#17233b;--muted:#667085;--white:#fff;--line:#e4eaf3;--shadow:0 14px 40px rgba(16,42,86,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8faff;color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.65}a{color:var(--blue);text-decoration:none}.container{width:min(1100px,90%);margin:auto}
-.site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1.6rem 'Manrope',sans-serif;color:var(--navy);letter-spacing:-1px}.brand span{color:var(--blue)}.nav-links{display:flex;align-items:center;gap:25px;list-style:none;margin:0;padding:0}.nav-links a{font-size:.92rem;font-weight:600;color:#526078;transition:.2s}.nav-links a:hover,.nav-links a.active{color:var(--blue)}.menu-toggle{display:none;border:0;background:var(--light);color:var(--navy);font-size:1.5rem;border-radius:8px;padding:5px 12px;cursor:pointer}
-.hero{min-height:510px;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:50px;padding-top:65px;padding-bottom:65px}.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:2px;color:var(--blue);margin:0 0 12px}.hero h1,.page-title h1{font:800 clamp(2.5rem,6vw,4.4rem)/1.12 'Manrope',sans-serif;letter-spacing:-2px;color:var(--navy);margin:0}.hero h1 span{color:var(--blue)}.hero h2{font:600 1.25rem 'Manrope',sans-serif;color:#526078;margin:18px 0 12px}.lead{max-width:570px;color:var(--muted);font-size:1.05rem}.button-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border:0;border-radius:9px;background:var(--blue);color:white;padding:12px 21px;font:700 .95rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 7px 18px rgba(37,99,235,.18);transition:.2s}.btn:hover{transform:translateY(-2px);background:#1d4ed8;color:#fff}.btn-outline{background:white;color:var(--blue);border:1px solid #cbdaf8;box-shadow:none}.btn-outline:hover{color:white}.profile-wrap{text-align:center}.profile-photo{width:260px;height:260px;margin:auto;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#dbeafe,#93c5fd);border:10px solid white;box-shadow:var(--shadow);color:var(--navy);font:800 5rem 'Manrope',sans-serif}.photo-note{font-size:.8rem;color:var(--muted);margin-top:12px}
-.section{padding:30px 0 85px}.section-heading{text-align:center;margin-bottom:28px}.section-heading h2,.content-card h2{font:750 1.5rem 'Manrope',sans-serif;color:var(--navy);margin:0 0 14px}.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info-card,.content-card{background:white;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:var(--shadow)}.info-card h3,.content-card h3{font:700 1.08rem 'Manrope',sans-serif;color:var(--navy);margin:10px 0}.info-card p,.content-card p{color:var(--muted);margin:7px 0}.card-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:var(--light);color:var(--blue);font-size:1.4rem}
-.page-section{padding-top:62px;padding-bottom:85px;min-height:calc(100vh - 140px)}.page-title{text-align:center;margin:0 auto 35px}.page-title h1{font-size:clamp(2.3rem,5vw,3.3rem)}.page-title>p:last-child{color:var(--muted);margin-top:12px}.content-card{max-width:850px;margin:0 auto}.content-card h2:not(:first-child){margin-top:25px}.clean-list{color:var(--muted);padding-left:22px}.clean-list li{padding:4px 0}
-.timeline{max-width:850px;margin:auto;position:relative}.timeline:before{content:"";position:absolute;left:10px;top:10px;bottom:10px;width:2px;background:#cfe0ff}.timeline-item{position:relative;padding-left:38px;margin-bottom:22px}.timeline-dot{position:absolute;left:3px;top:29px;width:16px;height:16px;background:var(--blue);border:4px solid #dbeafe;border-radius:50%;z-index:1}.date-label{font-size:.78rem!important;font-weight:800;letter-spacing:1px;color:var(--blue)!important;text-transform:uppercase}.note{max-width:850px;margin:20px auto;color:var(--muted);font-size:.92rem}.two-column{display:grid;grid-template-columns:1fr 1fr;gap:20px}.two-column .content-card{width:100%;margin:0}.skill{margin:20px 0}.skill-label{display:flex;justify-content:space-between;font-weight:600;font-size:.92rem;margin-bottom:8px}.skill-label span:last-child{color:var(--muted);font-size:.8rem}.skill-track{height:9px;border-radius:20px;background:#eaf0fa;overflow:hidden}.skill-track span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#2563eb,#60a5fa)}.tag-list{display:flex;gap:9px;flex-wrap:wrap}.tag-list span{background:var(--light);color:#1d4ed8;border:1px solid #dbeafe;padding:8px 12px;border-radius:30px;font-size:.86rem;font-weight:600}.sub-heading{margin-top:30px!important}
-.bio-top{display:flex;align-items:center;gap:18px;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:10px}.bio-top h2{margin:0}.mini-avatar{width:68px;height:68px;display:grid;place-items:center;border-radius:50%;background:#dbeafe;color:var(--navy);font:800 1.5rem 'Manrope',sans-serif}.muted{color:var(--muted)!important}.bio-table>div{display:grid;grid-template-columns:220px 1fr;gap:15px;padding:12px 4px;border-bottom:1px solid #edf1f7}.bio-table strong{color:var(--navy)}.bio-table span{color:var(--muted)}.print-btn{margin-top:22px}
-.contact-card{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.contact-form{display:flex;flex-direction:column;gap:9px}.contact-form label{font-weight:700;font-size:.9rem;color:var(--navy)}.contact-form input,.contact-form textarea{width:100%;border:1px solid #d8e0ed;border-radius:8px;padding:12px;font:inherit;color:var(--ink);background:#fbfdff;margin-bottom:8px}.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #bfdbfe;border-color:var(--blue)}.form-message{font-size:.9rem;color:#15803d}
-.footer{text-align:center;padding:22px;background:white;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}.footer p{margin:0}
-@media(max-width:800px){.nav-links{gap:14px}.hero{gap:20px}.profile-photo{width:210px;height:210px}.two-column{grid-template-columns:1fr}}
-@media(max-width:650px){.nav{min-height:65px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:16px 5% 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:14px}.nav-links.open{display:flex}.hero{grid-template-columns:1fr;text-align:center;padding-top:55px}.lead{margin-left:auto;margin-right:auto}.button-row{justify-content:center}.profile-wrap{grid-row:1}.profile-photo{width:180px;height:180px;font-size:3.5rem}.card-grid{grid-template-columns:1fr}.page-section{padding-top:42px}.contact-card{grid-template-columns:1fr}.bio-table>div{grid-template-columns:1fr;gap:2px}.content-card{padding:20px}}
-@media print{.site-header,.footer,.print-btn,.note{display:none!important}body{background:white}.page-section{padding:0}.content-card{box-shadow:none;border:0}.bio-table>div{break-inside:avoid}}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+
+        h2 {
+            color: pink;
+        }
+
+        table {
+            margin: auto;
+            background: #222;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 230px;
+            height: 40px;
+            font-size: 22px;
+            text-align: right;
+        }
+
+        button {
+            width: 55px;
+            height: 45px;
+            font-size: 18px;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .op {
+            background: blue;
+        }
+
+        .clear {
+            background: red;
+        }
+
+        .equal {
+            background: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Simple Calculator</h2>
+
+    <table>
+        <tr>
+            <td colspan="4">
+                <input id="exp" readonly>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <button class="clear"
+                onclick="clearScreen()">AC</button>
+            </td>
+
+            <td>
+                <button class="op"
+                onclick="square()">x²</button>
+            </td>
+
+            <td>
+                <button class="op"
+                onclick="squareRoot()">√</button>
+            </td>
+
+            <td>
+                <button class="op"
+                onclick="add('**')">xʸ</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td><button onclick="add('7')">7</button></td>
+            <td><button onclick="add('8')">8</button></td>
+            <td><button onclick="add('9')">9</button></td>
+            <td><button class="op" onclick="add('/')">÷</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="add('4')">4</button></td>
+            <td><button onclick="add('5')">5</button></td>
+            <td><button onclick="add('6')">6</button></td>
+            <td><button class="op" onclick="add('*')">×</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="add('1')">1</button></td>
+            <td><button onclick="add('2')">2</button></td>
+            <td><button onclick="add('3')">3</button></td>
+            <td><button class="op" onclick="add('-')">−</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="add('0')">0</button></td>
+            <td><button onclick="add('.')">.</button></td>
+            <td><button class="op" onclick="add('%')">%</button></td>
+            <td><button class="op" onclick="add('+')">+</button></td>
+        </tr>
+
+        <tr>
+            <td colspan="4">
+                <button class="equal"
+                style="width:230px"
+                onclick="calculate()">=</button>
+            </td>
+        </tr>
+    </table>
+
+    <script>
+        function add(value) {
+            document.getElementById("exp").value += value;
+        }
+
+        function clearScreen() {
+            document.getElementById("exp").value = "";
+        }
+
+        function calculate() {
+            let x = document.getElementById("exp").value;
+
+            try {
+                if (!/^[0-9+\-*/%.() ]+$/.test(x) &&
+                    !/^[0-9+\-*/%.() ]+$/.test(x.replace(/\*\*/g, "*"))) {
+                    throw new Error("Invalid");
+                }
+
+                let result = Function('"use strict"; return (' + x + ')')();
+
+                if (!Number.isFinite(result)) {
+                    throw new Error("Invalid");
+                }
+
+                document.getElementById("exp").value = result;
+            }
+            catch {
+                document.getElementById("exp").value = "Error";
+            }
+        }
+
+        function square() {
+            let x = Number(document.getElementById("exp").value);
+
+            document.getElementById("exp").value = x * x;
+        }
+
+        function squareRoot() {
+            let x = Number(document.getElementById("exp").value);
+
+            if (x < 0) {
+                document.getElementById("exp").value = "Error";
+            } else {
+                document.getElementById("exp").value = Math.sqrt(x);
+            }
+        }
+    </script>
+
+</body>
+</html>
