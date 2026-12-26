@@ -1,54 +1,170 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Ananya S</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <script defer src="script.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | Ananya S</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="script.js"></script>
 </head>
+
 <body>
+
+<!-- Navigation Bar -->
 <header class="site-header">
-  <nav class="nav container">
-    <a class="brand" href="index.html">Ananya<span>.</span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <ul class="nav-links">
-      <li><a class="active" href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="education.html">Education</a></li>
-      <li><a href="skills.html">Skills</a></li>
-      <li><a href="biodata.html">Bio-data</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+    <nav class="nav container">
+
+        <a class="brand" href="index.html">
+            Ananya<span>.</span>
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
 </header>
+
+<!-- Main Content -->
 <main>
-  <section class="hero container">
-    <div class="hero-content">
-      <p class="eyebrow">WELCOME TO MY WEBSITE</p>
-      <h1>Hello, I'm <span>Ananya S</span></h1>
-      <h2>Computer Science and Engineering Student</h2>
-      <p class="lead">I am interested in programming, problem-solving and web development. I enjoy learning new technologies and working on creative projects.</p>
-      <div class="button-row">
-        <a class="btn" href="about.html">Know More</a>
-        <a class="btn btn-outline" href="biodata.html">View Bio-data</a>
-      </div>
-    </div>
-    <div class="profile-wrap">
-      <div class="profile-photo" aria-label="Profile photo placeholder">AS</div>
-      <p class="photo-note">Add your photo as <strong>profile.jpg</strong></p>
-    </div>
-  </section>
-  <section class="container section">
-    <div class="section-heading"><p class="eyebrow">MY PROFILE</p><h2>A little about me</h2></div>
-    <div class="card-grid">
-      <article class="info-card"><div class="card-icon">⌘</div><h3>Programming</h3><p>Learning programming fundamentals and improving logical thinking.</p></article>
-      <article class="info-card"><div class="card-icon">◇</div><h3>Web Development</h3><p>Building simple, responsive and user-friendly web pages.</p></article>
-      <article class="info-card"><div class="card-icon">◎</div><h3>Teamwork</h3><p>Interested in collaborating, sharing ideas and learning together.</p></article>
-    </div>
-  </section>
+
+    <!-- Home Section -->
+    <section class="hero container">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                WELCOME TO MY WEBSITE
+            </p>
+
+            <h1>
+                Hello, I'm <span>Ananya S</span>
+            </h1>
+
+            <h2>
+                Computer Science and Engineering Student
+            </h2>
+
+            <p class="lead">
+                I am interested in programming, problem-solving
+                and web development. I enjoy learning new
+                technologies and working on creative projects.
+            </p>
+
+            <div class="button-row">
+
+                <a class="btn" href="about.html">
+                    Know More
+                </a>
+
+                <a class="btn btn-outline" href="biodata.html">
+                    View Bio-data
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Profile Photo -->
+        <div class="profile-wrap">
+
+    <img src="as.jpeg"
+         alt="Ananya S"
+         class="profile-photo">
+
+    <p class="photo-note">
+        Computer Science and Engineering Student
+    </p>
+
+</div>
+
+    </section>
+
+    <!-- My Profile Section -->
+    <section class="container section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">MY PROFILE</p>
+
+            <h2>A little about me</h2>
+
+        </div>
+
+        <div class="card-grid">
+
+            <article class="info-card">
+
+                <div class="card-icon">⌘</div>
+
+                <h3>Programming</h3>
+
+                <p>
+                    Learning programming fundamentals and
+                    improving logical thinking.
+                </p>
+
+            </article>
+
+            <article class="info-card">
+
+                <div class="card-icon">◇</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Building simple, responsive and
+                    user-friendly web pages.
+                </p>
+
+            </article>
+
+            <article class="info-card">
+
+                <div class="card-icon">◎</div>
+
+                <h3>Teamwork</h3>
+
+                <p>
+                    Interested in collaborating, sharing
+                    ideas and learning together.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
 </main>
-<footer class="footer"><p>© <span id="year"></span> Ananya S. All rights reserved.</p></footer>
+
+<!-- Footer -->
+<footer class="footer">
+
+    <p>
+        © <span id="year"></span> Ananya S.
+        All rights reserved.
+    </p>
+
+</footer>
+
 </body>
 </html>
+```
+

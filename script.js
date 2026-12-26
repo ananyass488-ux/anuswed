@@ -1,25 +1,42 @@
 $(document).ready(function () {
-  // Display the current year in the footer.
-  $("#year").text(new Date().getFullYear());
 
-  // Mobile navigation menu.
-  $(".menu-toggle").on("click", function () {
-    $(".nav-links").toggleClass("open");
-    const isExpanded = $(this).attr("aria-expanded") === "true";
-    $(this).attr("aria-expanded", String(!isExpanded));
-  });
+    // Mobile Navigation Menu
+    $(".menu-toggle").click(function () {
 
-  // Close the mobile menu after selecting a page.
-  $(".nav-links a").on("click", function () {
-    $(".nav-links").removeClass("open");
-    $(".menu-toggle").attr("aria-expanded", "false");
-  });
+        $("nav").toggleClass("active");
 
-  // Demonstration contact form (front-end only).
-  $("#contact-form").on("submit", function (event) {
-    event.preventDefault();
-    const visitorName = $("#visitor-name").val().trim();
-    $("#form-message").text("Thank you, " + visitorName + "! This demo form is working.");
-    this.reset();
-  });
+        let isOpen = $("nav").hasClass("active");
+
+        $(this).attr("aria-expanded", isOpen);
+
+    });
+
+
+    // Close menu when clicking a navigation link
+    $("nav a").click(function () {
+
+        $("nav").removeClass("active");
+
+        $(".menu-toggle").attr("aria-expanded", "false");
+
+    });
+
+
+    // Smooth Scrolling
+    $("a[href^='#']").click(function (event) {
+
+        let target = $(this).attr("href");
+
+        if (target.length > 1 && $(target).length) {
+
+            event.preventDefault();
+
+            $("html, body").animate({
+                scrollTop: $(target).offset().top
+            }, 600);
+
+        }
+
+    });
+
 });
